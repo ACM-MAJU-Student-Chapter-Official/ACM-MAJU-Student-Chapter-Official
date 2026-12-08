@@ -1,4 +1,5 @@
-{align="center"}
+<p align="center">
+
 # ACM MAJU
 
 ### Association for Computing Machinery --- Student Chapter
@@ -157,3 +158,5 @@ verified profiles.
 **Learn. Innovate. Collaborate. Lead.**
 
 [Visit the Official Website](https://acm-maju.vercel.app/)
+ 
+</p>
