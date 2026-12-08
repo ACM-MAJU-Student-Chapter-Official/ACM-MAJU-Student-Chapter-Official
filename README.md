@@ -14,7 +14,7 @@ Chapter](https://acm-maju.vercel.app/about/overview) ·
 ------------------------------------------------------------------------
 
 **Advancing Computing Through Learning, Innovation, and Leadership**
-:::About the Chapter
+About the Chapter
 ACM MAJU is the official student chapter of the Association for
 Computing Machinery at Muhammad Ali Jinnah University, Karachi. It is a
 student-led academic and technical community committed to fostering
@@ -114,6 +114,7 @@ ACM MAJU provides opportunities for students to participate in technical
 and non-technical activities, contribute to chapter initiatives, and
 collaborate with peers.
 
+
 Students can engage with the chapter by:
 - Participating in workshops, training programs, and competitions.
 - Contributing to departmental activities and student-led projects.
@@ -151,7 +152,7 @@ The chapter maintains an official presence on Instagram, Facebook,
 LinkedIn, YouTube, and TikTok. Use the social media links published on
 the ACM MAJU website to access the
 verified profiles.
-::: {align="center"}
+ 
 **ACM MAJU --- Student Chapter**\
 *Muhammad Ali Jinnah University, Karachi, Pakistan*
 
